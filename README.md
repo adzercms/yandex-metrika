@@ -1,5 +1,5 @@
 # adzercms/yandex-metrika
 
-Adds the Yandex Metrica counter after the visitor accepts cookies, sends offline conversions to it and shows the traffic in the admin panel
+Counts visits of the site with Yandex Metrica, shows them in the admin panel and shows visitors a cookie notice
 
 Read-only package repository: changes go to the monorepository https://github.com/adzercms/adzercms.
